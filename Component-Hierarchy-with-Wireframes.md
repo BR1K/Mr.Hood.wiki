@@ -26,7 +26,7 @@
   * `Notifications Container`
   * `Recent News Container`
 
-![](https://wireframe.cc/pro/pp/924d22027177563)
+![](https://wireframe.cc/pp/924d22027177563)
 
 ![](https://wireframe.cc/pro/pp/aff8ded83177564)
 
