@@ -7,6 +7,10 @@
     * `Footer`
 
 ## Nav Bar
+* `Nav Bar`
+  * Components:
+    * Search Bar
+    * Nav Links
 
 ## Main Page
 
