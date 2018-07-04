@@ -25,3 +25,13 @@
   * `Watchlist Container`
   * `Notifications Container`
   * `Recent News Container`
+
+![](https://wireframe.cc/pro/pp/924d22027177563)
+
+![](https://wireframe.cc/pro/pp/aff8ded83177564)
+
+![](https://wireframe.cc/pro/pp/35f9049ee177590)
+
+![](https://wireframe.cc/pro/pp/4ee9fd722177593)
+
+![](https://wireframe.cc/pro/pp/76b270bda177595)
