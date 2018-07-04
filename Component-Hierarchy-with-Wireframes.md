@@ -4,7 +4,6 @@
   * `App`
     * `NavBar`
     * `MainPage` (Portfolio)
-    * `Footer`
 
 ## Nav Bar
 * `Nav Bar`
@@ -24,5 +23,3 @@
   * `Watchlist Container`
   * `Notifications Container`
   * `Recent News Container`
-
-## Footer
