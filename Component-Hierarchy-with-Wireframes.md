@@ -16,5 +16,6 @@
 * `Main Page`
   * `Portfolio Chart Container`
   * `Watchlist Container`
+  * `Notifications Container`
 
 ## Footer
