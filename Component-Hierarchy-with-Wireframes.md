@@ -1,3 +1,5 @@
+
+***
 ### Functional Component Hierarchy
 
 * Root
@@ -5,3 +7,6 @@
 * * * NavBar
 * * * MainPage (Portfolio)
 * * * Footer
+***
+
+***
