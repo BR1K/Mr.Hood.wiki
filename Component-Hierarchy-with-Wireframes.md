@@ -17,5 +17,6 @@
   * `Portfolio Chart Container`
   * `Watchlist Container`
   * `Notifications Container`
+  * `Recent News Container`
 
 ## Footer
