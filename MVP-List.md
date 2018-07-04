@@ -1,5 +1,5 @@
 Mr.Hood
-•	Dashboard + Portfolio
-•	Asset/Stock Detail
-•	Watchlist
-•	Asset/Stock Search
+* 	Dashboard + Portfolio
+* 	Asset/Stock Detail
+* 	Watchlist
+* 	Asset/Stock Search
