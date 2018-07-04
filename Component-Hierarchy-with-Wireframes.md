@@ -9,6 +9,7 @@
 * `Nav Bar`
   * Components:
     * Search Bar
+      * Asset/Stock Search
     * Nav Links
       * `Account Button`
         * `User Profile Container`
