@@ -1,5 +1,3 @@
-
-***
 ## Functional Component Hierarchy
 
 * `Root`
