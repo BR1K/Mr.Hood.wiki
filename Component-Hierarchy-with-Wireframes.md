@@ -13,5 +13,8 @@
     * Nav Links
 
 ## Main Page
+* `Main Page`
+  * `Portfolio Chart Container`
+  * `Watchlist Container`
 
 ## Footer
