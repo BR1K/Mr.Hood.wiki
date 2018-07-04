@@ -11,6 +11,12 @@
   * Components:
     * Search Bar
     * Nav Links
+      * `Account Button`
+        * `User Profile Container`
+        * `Account Nav`
+        * `LogOut Button`
+      * `Home Button`
+      * `Notifications Button`
 
 ## Main Page
 * `Main Page`
