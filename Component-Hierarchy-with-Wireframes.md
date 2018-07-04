@@ -26,14 +26,12 @@
   * `Notifications Container`
   * `Recent News Container`
 
-![](https://imgur.com/a/I523lKT)
+![](https://github.com/BR1K/Mr.Hood/blob/master/images/Dashboard_wireframe.png?raw=true)
 
-![](https://wireframe.cc/pro/pp/aff8ded83177564)
+![](https://github.com/BR1K/Mr.Hood/blob/master/images/pop-up_wireframe.png?raw=true)
 
-![](https://wireframe.cc/pro/pp/35f9049ee177590)
+![](https://github.com/BR1K/Mr.Hood/blob/master/images/Stock_show_page_wireframe.png?raw=true)
 
-![](https://wireframe.cc/pro/pp/4ee9fd722177593)
+![](https://github.com/BR1K/Mr.Hood/blob/master/images/Sign_up_wireframe.png?raw=true)
 
-![](https://wireframe.cc/pro/pp/76b270bda177595)
-
-![](https://imgur.com/a/I523lKT?)
+![](https://github.com/BR1K/Mr.Hood/blob/master/images/Sign_in_wireframe.png?raw=true)
