@@ -18,8 +18,9 @@
       * `Notifications Button`
 
 ## Main Page
-* `Main Page`
+* `Dashboard`
   * `Portfolio Chart Container`
+    * Asset/ Stock Detail
   * `Watchlist Container`
   * `Notifications Container`
   * `Recent News Container`
