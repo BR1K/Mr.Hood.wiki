@@ -54,3 +54,24 @@
 | description | string    |                       |
 | volume      | integer   |                       |
 | avg_volume  | integer   |                       |
+
+## NewsList Items
+
+| Column Name | Data Type | Detail                |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| company_id  | integer   | foreign key           |
+| stock_id    | integer   | foreign key           |
+| title       | string    | not null              |
+| body        | string    | not null              |
+
+## Notifications
+
+| Column Name | Data Type | Detail                |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| company_id  | integer   | foreign key           |
+| stock_id    | integer   | foreign key           |
+| user_id     | integer   | foreign key, not null |
+| title       | string    | not null              |
+| body        | string    | not null              |
