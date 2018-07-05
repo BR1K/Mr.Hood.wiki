@@ -10,3 +10,47 @@
 | session_token   | string    | not null, unique      |
 | created_at      | date      | not null              |
 | updated_at      | date      | not null              |
+
+
+## Stocks
+
+| Column Name | Data Type | Detail                |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| company_id  | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+| price       | float     | not null              |
+
+## Watchlist Items
+
+| Column Name | Data Type | Detail                |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| stock_id    | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+
+## Portfolio Items
+
+| Column Name | Data Type | Detail                |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| stock_id    | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
+
+## Companies
+
+| Column Name | Data Type | Detail                |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| stock_id    | integer   | not null, foreign key |
+| name        | string    | not null              |
+| CEO         | string    | not null              |
+| day_high    | float     | not null              |
+| day_low     | float     | not null              |
+| 52wk_high   | float     | not null              |
+| 52wk_low    | float     | not null              |
+| market_cap  | float     |                       |
+| industry    | string    |                       |
+| description | string    |                       |
+| volume      | integer   |                       |
+| avg_volume  | integer   |                       |
