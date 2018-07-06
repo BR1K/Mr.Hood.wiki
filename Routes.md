@@ -13,4 +13,4 @@
 
 ### Session
 'POST' | /api/session (signin)
-'DELETE | /api/session (signout - no signout frontend route)
+'DELETE' | /api/session (signout - no signout frontend route)
