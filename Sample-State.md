@@ -27,7 +27,7 @@ entities: {
       52wk_high: { price: $6.28 }
       52wk_low: { price: $1.08 }
       volume: { date: 7/10/2018, vol: 8m }
-      avg_volume: { 6.5m }
+      avg_volume: 6.5m 
     },
   },
   
