@@ -20,6 +20,12 @@
 | company_id  | integer   | not null, foreign key |
 | user_id     | integer   | not null, foreign key |
 | price       | float     | not null              |
+| day_high    | float     | not null              |
+| day_low     | float     | not null              |
+| 52wk_high   | float     | not null              |
+| 52wk_low    | float     | not null              |
+| volume      | integer   |                       |
+| avg_volume  | integer   |                       |
 
 ## Watchlist Items
 
@@ -42,18 +48,11 @@
 | Column Name | Data Type | Detail                |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| stock_id    | integer   | not null, foreign key |
 | name        | string    | not null              |
 | CEO         | string    | not null              |
-| day_high    | float     | not null              |
-| day_low     | float     | not null              |
-| 52wk_high   | float     | not null              |
-| 52wk_low    | float     | not null              |
 | market_cap  | float     |                       |
 | industry    | string    |                       |
 | description | string    |                       |
-| volume      | integer   |                       |
-| avg_volume  | integer   |                       |
 
 ## NewsList Items
 
