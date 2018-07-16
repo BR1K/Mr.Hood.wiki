@@ -99,3 +99,11 @@
 | 52wk_low    | float     | not null              |
 | volume      | integer   |                       |
 | avg_volume  | integer   |                       |
+
+## Watchlist
+
+| Column Name | Data Type | Detail                |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| stock_id    | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
