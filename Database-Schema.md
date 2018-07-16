@@ -19,6 +19,7 @@
 | id          | integer   | not null, primary key |
 | company_id  | integer   | not null, foreign key |
 | user_id     | integer   | not null, foreign key |
+
 | price       | float     | not null              |
 | day_high    | float     | not null              |
 | day_low     | float     | not null              |
