@@ -21,7 +21,7 @@
 | symbol      | string    | not null              |
 
 
-## Watchlist
+## Watchlist Items
 
 | Column Name | Data Type | Detail                |
 |-------------|-----------|-----------------------|
@@ -38,13 +38,16 @@
 | portfolio_id| integer   | not null, foreign key |
 | num_shares  | integer   | not null              |
 | price       | integer   | not null              |
+| type        | string    | not null              |
+| created_at  | date      | not null              |
+| updated_at  | date      | not null              |
 
 ## Portfolio
 
 | Column Name | Data Type | Detail                |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| holding_id  | integer   | not null, foreign key |
+| user_id     | integer   | not null, foreign key |
 
 
 
