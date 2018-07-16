@@ -36,13 +36,14 @@
 | id          | integer   | not null, primary key |
 | stock_id    | integer   | not null, foreign key |
 | user_id     | integer   | not null, foreign key |
+| num_shares  | integer   | not null              |
 
 ## Portfolio Items
 
 | Column Name | Data Type | Detail                |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| ownership_id| integer   | not null, foreign key |
+| holding_id  | integer   | not null, foreign key |
 
 
 
