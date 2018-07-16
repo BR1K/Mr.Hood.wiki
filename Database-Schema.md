@@ -29,7 +29,7 @@
 | stock_id    | integer   | not null, foreign key |
 | user_id     | integer   | not null, foreign key |
 
-## Ownership Table
+## Holdings
 
 | Column Name | Data Type | Detail                |
 |-------------|-----------|-----------------------|
