@@ -1,3 +1,4 @@
+# MVP:
 ## Users
 
 | Column Name     | Data Type | Detail                |
@@ -51,16 +52,10 @@
 | id          | integer   | not null, primary key |
 | ownership_id| integer   | not null, foreign key |
 
-## Companies
 
-| Column Name | Data Type | Detail                |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| CEO         | string    | not null              |
-| market_cap  | float     |                       |
-| industry    | string    |                       |
-| description | string    |                       |
+
+
+# Bonus: 
 
 ## NewsList Items
 
@@ -82,3 +77,16 @@
 | user_id     | integer   | foreign key, not null |
 | title       | string    | not null              |
 | body        | string    | not null              |
+
+# Old:
+
+## Companies
+
+| Column Name | Data Type | Detail                |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| CEO         | string    | not null              |
+| market_cap  | float     |                       |
+| industry    | string    |                       |
+| description | string    |                       |
